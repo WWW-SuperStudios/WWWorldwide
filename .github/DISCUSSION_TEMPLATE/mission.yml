@@ -1,0 +1,22 @@
+title: "Mission: "
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: Current sentence
+      description: Copy the sentence from MISSION.md you'd change (or say "new").
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Your wording
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What it changes, and any of the studio's work that supports it.
+    validations:
+      required: true
