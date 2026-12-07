@@ -20,9 +20,9 @@ WWW SuperStudios is a creative studio where people and AI work as one. We make f
 
 ## Licences
 
-- Words and documents in this repo, and the files in `brand/`: [CC BY 4.0](LICENSE).
+- Original words and documents in this repo: [CC BY 4.0](LICENSE). Credit WWW SuperStudios.
 - Code (the scripts in `scripts/`): [MIT](LICENSE-CODE).
-- The name **WWW SuperStudios** and the trishul mark are not licensed by either. [BRAND.md](BRAND.md) says how you may use them.
+- Brand assets in `brand/`: all rights reserved. See [NOTICE](NOTICE) and [BRAND.md](BRAND.md).
 
 ## Contact
 

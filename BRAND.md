@@ -38,9 +38,9 @@ For anything else, ask: [hello@wwwsuperstudios.com](mailto:hello@wwwsuperstudios
 
 ## Licence and trademarks
 
-The files in `brand/` are shared under [CC BY 4.0](LICENSE). That licence covers copyright in the files only; it grants no rights in the name or the mark (CC BY 4.0, section 2(b)(2)). WWW SuperStudios™ and the trishul mark are trademarks of WWW SuperStudios, and the rules above say how they may be used.
+Brand assets in `brand/` are all rights reserved for this and future releases. The permissions above apply to the WWW SuperStudios name and trishul mark. Earlier copies received under CC BY 4.0 keep that licence.
 
-Credit line: "Mark © WWW SuperStudios, CC BY 4.0".
+Credit line: "Mark © WWW SuperStudios".
 
 ## Colours
 
